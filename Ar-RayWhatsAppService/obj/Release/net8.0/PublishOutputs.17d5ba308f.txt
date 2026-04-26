@@ -1,0 +1,12 @@
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Ar-RayWhatsAppService.exe
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Ar-RayWhatsAppService.dll
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Ar-RayWhatsAppService.deps.json
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Ar-RayWhatsAppService.runtimeconfig.json
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Ar-RayWhatsAppService.pdb
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\Newtonsoft.Json.dll
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\OpenAI.dll
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\System.ClientModel.dll
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\System.Memory.Data.dll
+C:\Users\Abdur\source\repos\Ar-RayWhatsAppService\Ar-RayWhatsAppService\obj\Release\net8.0\PubTmp\Out\System.Net.ServerSentEvents.dll

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|c:\\users\\abdur\\source\\repos\\ar-raywhatsappservice\\ar-raywhatsappservice\\controllers\\whatsappcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|solutionrelative:ar-raywhatsappservice\\controllers\\whatsappcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|c:\\users\\abdur\\source\\repos\\ar-raywhatsappservice\\ar-raywhatsappservice\\util\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|solutionrelative:ar-raywhatsappservice\\util\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|c:\\users\\abdur\\source\\repos\\ar-raywhatsappservice\\ar-raywhatsappservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|solutionrelative:ar-raywhatsappservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|c:\\users\\abdur\\source\\repos\\ar-raywhatsappservice\\ar-raywhatsappservice\\services\\hr\\hrchatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|solutionrelative:ar-raywhatsappservice\\services\\hr\\hrchatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|c:\\users\\abdur\\source\\repos\\ar-raywhatsappservice\\ar-raywhatsappservice\\util\\iutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0EF124-EE02-4C0F-A338-1FA214C99C04}|Ar-RayWhatsAppService\\Ar-RayWhatsAppService.csproj|solutionrelative:ar-raywhatsappservice\\util\\iutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Program.cs",
+              "RelativeDocumentMoniker": "Ar-RayWhatsAppService\\Program.cs",
+              "ToolTip": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Program.cs",
+              "RelativeToolTip": "Ar-RayWhatsAppService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:44:41.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUtil.cs",
+              "DocumentMoniker": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Util\\IUtil.cs",
+              "RelativeDocumentMoniker": "Ar-RayWhatsAppService\\Util\\IUtil.cs",
+              "ToolTip": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Util\\IUtil.cs",
+              "RelativeToolTip": "Ar-RayWhatsAppService\\Util\\IUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:38:00.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WhatsAppController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Controllers\\WhatsAppController.cs",
+              "RelativeDocumentMoniker": "Ar-RayWhatsAppService\\Controllers\\WhatsAppController.cs",
+              "ToolTip": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Controllers\\WhatsAppController.cs",
+              "RelativeToolTip": "Ar-RayWhatsAppService\\Controllers\\WhatsAppController.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAADwvwcBAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:19:04.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Util.cs",
+              "DocumentMoniker": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Util\\Util.cs",
+              "RelativeDocumentMoniker": "Ar-RayWhatsAppService\\Util\\Util.cs",
+              "ToolTip": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Util\\Util.cs",
+              "RelativeToolTip": "Ar-RayWhatsAppService\\Util\\Util.cs",
+              "ViewState": "AgIAAEMCAAAAAAAAAADwv1sCAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:21:03.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HrChatService.cs",
+              "DocumentMoniker": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Services\\HR\\HrChatService.cs",
+              "RelativeDocumentMoniker": "Ar-RayWhatsAppService\\Services\\HR\\HrChatService.cs",
+              "ToolTip": "C:\\Users\\Abdur\\source\\repos\\Ar-RayWhatsAppService\\Ar-RayWhatsAppService\\Services\\HR\\HrChatService.cs",
+              "RelativeToolTip": "Ar-RayWhatsAppService\\Services\\HR\\HrChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:26:31.365Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
